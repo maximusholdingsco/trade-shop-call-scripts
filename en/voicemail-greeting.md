@@ -1,0 +1,1 @@
+"Thanks for calling [Shop]. We're on a job right now. Please leave your name, number, address and what you need, and we'll call you back today. Para español, deje su mensaje y le regresamos la llamada en español."

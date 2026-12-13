@@ -1,0 +1,1 @@
+"Gracias por llamar a [Negocio]. En este momento estamos en un trabajo. Deje su nombre, número, dirección y lo que necesita, y le regresamos la llamada hoy. For English, leave a message and we'll call you back in English."
